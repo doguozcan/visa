@@ -1,6 +1,6 @@
 # VISA
 
-A starter kit for building production-ready applications with the VISA (Vue + Inertia + Shadcn + Adonis) stack.
+A modern starter kit for building applications with the VISA stack.
 
 # Tech Stack
 
