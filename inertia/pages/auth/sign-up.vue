@@ -16,34 +16,28 @@ defineOptions({
     <CardContent>
       <Form v-slot="{ processing, errors }" route="registration.store">
         <FieldGroup>
-          <Field>
-            <FieldLabel for="fullName">Full Name</FieldLabel>
-            <Input id="fullName" name="fullName" type="text" required />
-            <FieldDescription v-if="errors.fullName" class="text-destructive">
-              {{ errors.fullName }}
-            </FieldDescription>
-          </Field>
-          <Field>
-            <FieldLabel for="email">Email</FieldLabel>
-            <Input id="email" name="email" type="text" required />
-            <FieldDescription v-if="errors.email" class="text-destructive">
-              {{ errors.email }}
-            </FieldDescription>
-          </Field>
-          <Field>
-            <FieldLabel for="password">Password</FieldLabel>
-            <Input id="password" name="password" type="password" />
-            <FieldDescription v-if="errors.password" class="text-destructive">
-              {{ errors.password }}
-            </FieldDescription>
-          </Field>
-          <Field>
-            <FieldLabel for="passwordConfirmation">Password Confirmation</FieldLabel>
-            <Input id="passwordConfirmation" name="passwordConfirmation" type="password" />
-            <FieldDescription v-if="errors.passwordConfirmation" class="text-destructive">
-              {{ errors.passwordConfirmation }}
-            </FieldDescription>
-          </Field>
+          <FormField
+            name="fullName"
+            label="Full Name"
+            type="text"
+            :error="errors.fullName"
+            required
+          />
+          <FormField name="email" label="Email" type="text" :error="errors.email" required />
+          <FormField
+            name="password"
+            label="Password"
+            type="password"
+            :error="errors.password"
+            required
+          />
+          <FormField
+            name="passwordConfirmation"
+            label="Password Confirmation"
+            type="password"
+            :error="errors.passwordConfirmation"
+            required
+          />
           <Field>
             <Button :disabled="processing">Sign Up</Button>
             <FieldDescription class="text-center">

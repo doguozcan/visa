@@ -30,17 +30,12 @@ declare module 'vue' {
     FieldSeparator: typeof import('./inertia/components/ui/field/FieldSeparator.vue')['default']
     FieldSet: typeof import('./inertia/components/ui/field/FieldSet.vue')['default']
     FieldTitle: typeof import('./inertia/components/ui/field/FieldTitle.vue')['default']
-    Flash_toasts: typeof import('./inertia/components/flash_toasts.vue')['default']
+    FormField: typeof import('./inertia/components/FormField.vue')['default']
     Input: typeof import('./inertia/components/ui/input/Input.vue')['default']
     Label: typeof import('./inertia/components/ui/label/Label.vue')['default']
-    Logo: typeof import('./inertia/components/logo.vue')['default']
-    Nav_link: typeof import('./inertia/components/nav_link.vue')['default']
-    Page: typeof import('./inertia/components/page.vue')['default']
-    Section: typeof import('./inertia/components/section.vue')['default']
     Separator: typeof import('./inertia/components/ui/separator/Separator.vue')['default']
     Sonner: typeof import('./inertia/components/ui/sonner/Sonner.vue')['default']
     Theme: typeof import('./inertia/components/Theme.vue')['default']
-    Theme_toggle: typeof import('./inertia/components/theme_toggle.vue')['default']
     Toaster: typeof import('./inertia/components/Toaster.vue')['default']
   }
 }

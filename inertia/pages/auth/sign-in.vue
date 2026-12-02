@@ -16,22 +16,16 @@ defineOptions({
     <CardContent>
       <Form v-slot="{ processing, errors }" route="session.store">
         <FieldGroup>
-          <Field>
-            <FieldLabel for="email">Email</FieldLabel>
-            <Input id="email" name="email" type="text" required />
-            <FieldDescription v-if="errors.email" class="text-destructive">
-              {{ errors.email }}
-            </FieldDescription>
-          </Field>
-          <Field>
-            <FieldLabel for="password">Password</FieldLabel>
-            <Input id="password" name="password" type="password" />
-            <FieldDescription v-if="errors.password" class="text-destructive">
-              {{ errors.password }}
-            </FieldDescription>
-          </Field>
+          <FormField name="email" label="Email" type="text" :error="errors.email" required />
+          <FormField
+            name="password"
+            label="Password"
+            type="password"
+            :error="errors.password"
+            required
+          />
           <Field orientation="horizontal">
-            <Checkbox id="rememberMe" name="rememberMe" />
+            <Checkbox id="rememberMe" name="rememberMe" :default-value="true" />
             <FieldLabel for="rememberMe">Remember me</FieldLabel>
           </Field>
           <Field>
