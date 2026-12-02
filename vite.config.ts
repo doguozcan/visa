@@ -10,7 +10,7 @@ export default defineConfig({
     adonisjs({ entryPoints: ['inertia/app.ts'], reload: ['resources/views/**/*.edge'] }),
     tailwindcss(),
     Components({
-      dirs: ['inertia/components'],
+      dirs: ['inertia/components/**'],
     }),
   ],
 

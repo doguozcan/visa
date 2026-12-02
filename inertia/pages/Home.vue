@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import { Head } from '@inertiajs/vue3'
 import { Layers, Paintbrush, Server, Zap } from '@lucide/vue'
-import GitHubIcon from '~/components/icons/GitHub.vue'
 
 const year = new Date().getFullYear()
 
@@ -68,7 +67,7 @@ const stack = [
 
       <Button as-child variant="ghost" size="sm">
         <a href="https://github.com/doguozcan/visa" target="_blank" rel="noopener noreferrer">
-          <GitHubIcon />
+          <GitHub />
           View the source code
         </a>
       </Button>
