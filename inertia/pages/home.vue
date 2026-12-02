@@ -1,13 +1,7 @@
 <script setup lang="ts">
 import { Head } from '@inertiajs/vue3'
 import { Layers, Paintbrush, Server, Zap } from '@lucide/vue'
-
-import AppLayout from '~/layouts/app.vue'
 import GitHubIcon from '~/components/icons/GitHub.vue'
-
-defineOptions({
-  layout: AppLayout,
-})
 
 const year = new Date().getFullYear()
 

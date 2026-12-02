@@ -5,11 +5,13 @@ import { createInertiaApp } from '@inertiajs/vue3'
 import { TuyauProvider } from '@adonisjs/inertia/vue'
 import { createApp, type DefineComponent, h } from 'vue'
 import { resolvePageComponent } from '@adonisjs/inertia/helpers'
+import AppLayout from './layouts/app.vue'
 
 const appName = import.meta.env.VITE_APP_NAME || 'AdonisJS'
 
 createInertiaApp({
   title: (title) => (title ? `${title} - ${appName}` : appName),
+  layout: () => AppLayout,
   resolve: (name) => {
     return resolvePageComponent(
       `./pages/${name}.vue`,

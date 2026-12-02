@@ -2,11 +2,6 @@
 import { Head, usePage } from '@inertiajs/vue3'
 import { Braces, CalendarDays, Database, Globe, Mail, PanelsTopLeft, Route } from '@lucide/vue'
 import { computed } from 'vue'
-import AppLayout from '~/layouts/app.vue'
-
-defineOptions({
-  layout: AppLayout,
-})
 
 const page = usePage()
 const user = computed(() => page.props.user!)
