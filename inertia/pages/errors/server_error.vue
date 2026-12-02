@@ -1,21 +1,9 @@
-<script setup lang="ts">
-import { Link } from '@adonisjs/inertia/vue'
-import { ArrowLeft, ServerCrash } from '@lucide/vue'
-</script>
-
 <template>
-  <div class="flex flex-col min-h-screen justify-center items-center gap-2">
-    <ServerCrash />
+  <p class="text-6xl font-bold tracking-tight">500</p>
 
-    <p class="font-bold tracking-tight">500</p>
+  <h1 class="text-xl font-semibold">Something went wrong</h1>
 
-    <p class="font-semibold text-muted-foreground">Server error.</p>
-
-    <Link route="home">
-      <Button variant="outline">
-        <ArrowLeft />
-        Go back to home
-      </Button>
-    </Link>
-  </div>
+  <p class="max-w-md text-muted-foreground">
+    An unexpected error occurred on our side. Please try again in a moment.
+  </p>
 </template>

@@ -1,21 +1,9 @@
-<script setup lang="ts">
-import { Link } from '@adonisjs/inertia/vue'
-import { ArrowLeft, FileQuestionMark } from '@lucide/vue'
-</script>
-
 <template>
-  <div class="flex flex-col min-h-screen justify-center items-center gap-2">
-    <FileQuestionMark />
+  <p class="text-6xl font-bold tracking-tight">404</p>
 
-    <p class="font-bold tracking-tight">404</p>
+  <h1 class="text-xl font-semibold">Page not found</h1>
 
-    <p class="font-semibold text-muted-foreground">Not found.</p>
-
-    <Link route="home">
-      <Button variant="outline">
-        <ArrowLeft />
-        Go back to home
-      </Button>
-    </Link>
-  </div>
+  <p class="max-w-md text-muted-foreground">
+    The page you are looking for does not exist or has been moved.
+  </p>
 </template>
