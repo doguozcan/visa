@@ -11,7 +11,7 @@ import { middleware } from '#start/kernel'
 import { controllers } from '#generated/controllers'
 import router from '@adonisjs/core/services/router'
 
-router.on('/').renderInertia('home', {}).as('home')
+router.on('/').renderInertia('Home', {}).as('home')
 
 router
   .group(() => {
@@ -25,7 +25,7 @@ router
 
 router
   .group(() => {
-    router.on('dashboard').renderInertia('dashboard', {}).as('dashboard')
+    router.on('dashboard').renderInertia('Dashboard', {}).as('dashboard')
 
     router.post('sign-out', [controllers.Session, 'destroy'])
   })

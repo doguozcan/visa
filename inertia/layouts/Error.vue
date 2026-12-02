@@ -7,7 +7,7 @@ import { useColorMode } from '@vueuse/core'
 useColorMode()
 
 const page = usePage()
-const isServerError = computed(() => page.component === 'errors/server_error')
+const isServerError = computed(() => page.component === 'errors/ServerError')
 
 function reload() {
   window.location.reload()

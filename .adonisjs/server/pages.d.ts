@@ -9,11 +9,11 @@ type ExtractProps<T> = Omit<
 
 declare module '@adonisjs/inertia/types' {
   export interface InertiaPages {
-    'auth/sign-in': ExtractProps<(typeof import('../../inertia/pages/auth/sign-in.vue'))['default']>
-    'auth/sign-up': ExtractProps<(typeof import('../../inertia/pages/auth/sign-up.vue'))['default']>
-    'dashboard': ExtractProps<(typeof import('../../inertia/pages/dashboard.vue'))['default']>
-    'errors/not_found': ExtractProps<(typeof import('../../inertia/pages/errors/not_found.vue'))['default']>
-    'errors/server_error': ExtractProps<(typeof import('../../inertia/pages/errors/server_error.vue'))['default']>
-    'home': ExtractProps<(typeof import('../../inertia/pages/home.vue'))['default']>
+    'auth/SignIn': ExtractProps<(typeof import('../../inertia/pages/auth/SignIn.vue'))['default']>
+    'auth/SignUp': ExtractProps<(typeof import('../../inertia/pages/auth/SignUp.vue'))['default']>
+    'Dashboard': ExtractProps<(typeof import('../../inertia/pages/Dashboard.vue'))['default']>
+    'Home': ExtractProps<(typeof import('../../inertia/pages/Home.vue'))['default']>
+    'errors/NotFound': ExtractProps<(typeof import('../../inertia/pages/errors/NotFound.vue'))['default']>
+    'errors/ServerError': ExtractProps<(typeof import('../../inertia/pages/errors/ServerError.vue'))['default']>
   }
 }
