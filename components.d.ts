@@ -37,7 +37,7 @@ declare module 'vue' {
     NavigationBarButton: typeof import('./inertia/components/NavigationBarButton.vue')['default']
     Separator: typeof import('./inertia/components/ui/separator/Separator.vue')['default']
     Sonner: typeof import('./inertia/components/ui/sonner/Sonner.vue')['default']
-    Theme: typeof import('./inertia/components/Theme.vue')['default']
+    ThemeToggle: typeof import('./inertia/components/ThemeToggle.vue')['default']
     Toaster: typeof import('./inertia/components/Toaster.vue')['default']
   }
 }

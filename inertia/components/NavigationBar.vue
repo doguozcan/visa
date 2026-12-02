@@ -24,7 +24,7 @@ const user = computed(() => page.props.user)
     </div>
 
     <div class="flex flex-1 justify-end space-x-2">
-      <Theme />
+      <ThemeToggle />
 
       <NavigationBarButton v-if="user" route="session.destroy">
         <LogOut />
