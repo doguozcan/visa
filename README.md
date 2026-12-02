@@ -7,22 +7,22 @@ A modern starter kit for building applications with the VISA stack.
 <table>
   <tr>
     <td>Backend</td>
-    <td><a href="https://adonisjs.com">Adonis</a>, a backend-first batteries-included type-safe framework.</td>
+    <td><a href="https://adonisjs.com">Adonis</a>: Backend-first, batteries-included, type-safe framework.</td>
   </tr>
 
   <tr>
     <td>Frontend</td>
-    <td><a href="https://vuejs.org">Vue</a>, an approachable performant and versatile framework for building web user interfaces.</td>
+    <td><a href="https://vuejs.org">Vue</a>: Approachable, performant and versatile UI framework.</td>
   </tr>
 
   <tr>
     <td>Bridge</td>
-    <td><a href="https://inertiajs.com">Inertia</a>, a modern monolith approach to building single-page applications with server-side routing.</td>
+    <td><a href="https://inertiajs.com">Inertia</a>: Modern monolith SPAs with server-side routing.</td>
   </tr>
 
   <tr>
     <td>Components</td>
-    <td><a href="https://shadcn-vue.com">Shadcn</a>, a collection of beautifully designed accessible customizable components.</td>
+    <td><a href="https://shadcn-vue.com">Shadcn</a>: Beautiful, accessible and customizable components.</td>
   </tr>
 </table>
 
