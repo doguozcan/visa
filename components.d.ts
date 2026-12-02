@@ -11,6 +11,9 @@ export {}
 /* prettier-ignore */
 declare module 'vue' {
   export interface GlobalComponents {
+    Avatar: typeof import('./inertia/components/ui/avatar/Avatar.vue')['default']
+    AvatarFallback: typeof import('./inertia/components/ui/avatar/AvatarFallback.vue')['default']
+    Badge: typeof import('./inertia/components/ui/badge/Badge.vue')['default']
     Button: typeof import('./inertia/components/ui/button/Button.vue')['default']
     Card: typeof import('./inertia/components/ui/card/Card.vue')['default']
     CardAction: typeof import('./inertia/components/ui/card/CardAction.vue')['default']
