@@ -1,9 +1,9 @@
 <template>
   <NavigationBar />
 
-  <Main>
+  <MainContent>
     <slot />
-  </Main>
+  </MainContent>
 
   <Toaster />
 </template>

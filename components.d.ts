@@ -33,7 +33,7 @@ declare module 'vue' {
     FormField: typeof import('./inertia/components/FormField.vue')['default']
     Input: typeof import('./inertia/components/ui/input/Input.vue')['default']
     Label: typeof import('./inertia/components/ui/label/Label.vue')['default']
-    Main: typeof import('./inertia/components/Main.vue')['default']
+    MainContent: typeof import('./inertia/components/MainContent.vue')['default']
     NavigationBar: typeof import('./inertia/components/NavigationBar.vue')['default']
     NavigationBarButton: typeof import('./inertia/components/NavigationBarButton.vue')['default']
     Separator: typeof import('./inertia/components/ui/separator/Separator.vue')['default']
