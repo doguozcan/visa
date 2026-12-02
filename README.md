@@ -26,6 +26,24 @@ A modern starter kit for building applications with the VISA stack.
   </tr>
 </table>
 
+# Screenshots
+
+## Home
+
+![Home page](docs/screenshots/home.png)
+
+## Sign Up
+
+![Sign up page](docs/screenshots/sign-up.png)
+
+## Dashboard
+
+![Dashboard page](docs/screenshots/dashboard.png)
+
+## Server Error
+
+![Server error page](docs/screenshots/server-error.png)
+
 # Installation
 
 ## Initialize the project
