@@ -31,6 +31,7 @@ declare module 'vue' {
     FieldSet: typeof import('./inertia/components/ui/field/FieldSet.vue')['default']
     FieldTitle: typeof import('./inertia/components/ui/field/FieldTitle.vue')['default']
     FormField: typeof import('./inertia/components/FormField.vue')['default']
+    GitHub: typeof import('./inertia/components/icons/GitHub.vue')['default']
     Input: typeof import('./inertia/components/ui/input/Input.vue')['default']
     Label: typeof import('./inertia/components/ui/label/Label.vue')['default']
     MainContent: typeof import('./inertia/components/MainContent.vue')['default']

@@ -4,6 +4,13 @@ import { vue } from '@adonisjs/eslint-config/vue'
 export default configApp(
   ...vue,
   {
+    files: ['**/*.ts', '**/*.vue'],
+    ignores: ['.adonisjs/**'],
+    rules: {
+      '@typescript-eslint/no-unused-vars': 'error',
+    },
+  },
+  {
     files: ['inertia/**/*.ts'],
     rules: {
       'vue/component-api-style': 'off',
