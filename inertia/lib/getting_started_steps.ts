@@ -10,16 +10,8 @@ export type GettingStartedStep = {
 
 export const gettingStartedSteps: GettingStartedStep[] = [
   {
-    title: 'Start the dev server',
-    description:
-      'Keep it running in its own terminal for every step below. Besides serving the app, it regenerates the controller index, route names and frontend types whenever you add a file.',
-    command: 'npm run dev',
-    result:
-      'The terminal shows "Server address: http://localhost:3333" and "watching file system for changes...".',
-  },
-  {
     title: 'Generate the Note model, migration, controller and transformer',
-    description: 'Run this in a second terminal, from the project root.',
+    description: 'Run this in a terminal, from the project root.',
     command: 'node ace make:model Note -m -c -t',
     result:
       'Four "DONE: create" lines: app/models/note.ts, database/migrations/<timestamp>_create_notes_table.ts, app/transformers/note_transformer.ts and app/controllers/notes_controller.ts.',
@@ -77,7 +69,7 @@ export const createNoteValidator = vine.create({
       'The transformer picks which fields are sent to the page. The dev server turns it into a Data.Note type you can use in Vue.',
     file: 'app/transformers/note_transformer.ts',
     code: `import { BaseTransformer } from '@adonisjs/core/transformers'
-import Note from '#models/note'
+import type Note from '#models/note'
 
 export default class NoteTransformer extends BaseTransformer<Note> {
   toObject() {
@@ -129,7 +121,7 @@ export default class NotesController {
   {
     title: 'Register the routes',
     description:
-      'Add these three lines inside the group that uses middleware.auth(), right under the sign-out route. controllers.Notes only exists while the dev server from step 1 is running.',
+      'Add these three lines inside the group that uses middleware.auth(), right under the sign-out route.',
     file: 'start/routes.ts',
     code: `    router.get('notes', [controllers.Notes, 'index'])
     router.post('notes', [controllers.Notes, 'store'])
