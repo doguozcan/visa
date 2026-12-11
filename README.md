@@ -17,12 +17,12 @@ A modern starter kit for building applications with the VISA stack.
 
   <tr>
     <td>Bridge</td>
-    <td><a href="https://inertiajs.com">Inertia</a>. A modern monolith SPAs with server-side routing.</td>
+    <td><a href="https://inertiajs.com">Inertia</a>. A seamless bridge between Adonis and Vue, enabling SPA experiences with server-side routing.</td>
   </tr>
 
   <tr>
     <td>Components</td>
-    <td><a href="https://shadcn-vue.com">Shadcn</a>. A beautiful, accessible and customizable components library.</td>
+    <td><a href="https://shadcn-vue.com">Shadcn</a>. A collection of beautifully designed, accessible, and customizable UI components.</td>
   </tr>
 </table>
 
