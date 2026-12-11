@@ -167,12 +167,7 @@ const formatDate = (date: string) =>
             </Field>
             <Field>
               <FieldLabel for="content">Content</FieldLabel>
-              <textarea
-                id="content"
-                name="content"
-                rows="4"
-                class="w-full rounded-md border bg-transparent px-3 py-2 text-sm shadow-xs"
-              />
+              <Textarea id="content" name="content" class="min-h-24" />
               <FieldDescription v-if="errors.content" class="text-destructive">
                 {{ errors.content }}
               </FieldDescription>
