@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { Head, usePage } from '@inertiajs/vue3'
-import { CalendarDays, Check, CircleCheck, Copy, FileCode, Mail, Terminal } from '@lucide/vue'
-import { useClipboard, useLocalStorage } from '@vueuse/core'
+import { CalendarDays, CircleCheck, Mail } from '@lucide/vue'
+import { useLocalStorage } from '@vueuse/core'
 import { computed } from 'vue'
 import { gettingStartedSteps } from '~/utils/getting_started_steps'
 
@@ -29,8 +29,6 @@ function setDone(index: number, done: boolean | 'indeterminate') {
       ? [...new Set([...gettingStartedProgress.value, index])]
       : gettingStartedProgress.value.filter((item) => item !== index)
 }
-
-const { copy, copied, text: copiedText } = useClipboard({ copiedDuring: 1500 })
 </script>
 
 <template>
@@ -92,37 +90,9 @@ const { copy, copied, text: copiedText } = useClipboard({ copiedDuring: 1500 })
               </label>
               <p class="text-muted-foreground tracking-tight">{{ step.description }}</p>
 
-              <div v-if="step.command" class="flex items-center gap-2">
-                <Terminal class="size-4 shrink-0 text-muted-foreground" />
-                <code class="rounded-md bg-muted px-2 py-1 text-xs">{{ step.command }}</code>
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  class="size-7"
-                  aria-label="Copy command"
-                  @click="copy(step.command)"
-                >
-                  <Check v-if="copied && copiedText === step.command" />
-                  <Copy v-else />
-                </Button>
-              </div>
+              <StepCodeBlock v-if="step.command" :code="step.command" language="bash" />
 
-              <div v-if="step.code" class="rounded-md border overflow-hidden">
-                <div class="flex items-center justify-between gap-2 border-b bg-muted px-3 py-1">
-                  <span class="flex items-center gap-2 text-xs text-muted-foreground min-w-0">
-                    <FileCode class="size-3.5 shrink-0" />
-                    <span class="truncate">{{ step.file }}</span>
-                  </span>
-                  <Button variant="ghost" size="sm" class="h-7" @click="copy(step.code)">
-                    <Check v-if="copied && copiedText === step.code" />
-                    <Copy v-else />
-                    {{ copied && copiedText === step.code ? 'Copied' : 'Copy' }}
-                  </Button>
-                </div>
-                <pre
-                  class="max-h-96 overflow-auto p-3 text-xs leading-relaxed"
-                ><code>{{ step.code }}</code></pre>
-              </div>
+              <StepCodeBlock v-if="step.code" :code="step.code" :file="step.file" />
 
               <p v-if="step.result" class="flex gap-2 text-muted-foreground">
                 <CircleCheck class="size-4 shrink-0 mt-0.5 text-green-600" />

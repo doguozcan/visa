@@ -14,6 +14,8 @@ export default configApp(
     files: ['inertia/**/*.ts'],
     rules: {
       'vue/component-api-style': 'off',
+      '@typescript-eslint/no-shadow': 'off',
+      '@unicorn/filename-case': 'off',
     },
   },
   {
