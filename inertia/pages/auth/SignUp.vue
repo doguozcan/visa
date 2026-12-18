@@ -17,30 +17,25 @@ import { Form, Link } from '@adonisjs/inertia/vue'
           <Field>
             <FieldLabel for="fullName">Full Name</FieldLabel>
             <Input id="fullName" name="fullName" type="text" required />
-            <FieldDescription v-if="errors.fullName" class="text-destructive">
-              {{ errors.fullName }}
-            </FieldDescription>
+            <FieldError v-if="errors.fullName" :errors="[errors.fullName]" />
           </Field>
           <Field>
             <FieldLabel for="email">Email</FieldLabel>
             <Input id="email" name="email" type="text" required />
-            <FieldDescription v-if="errors.email" class="text-destructive">
-              {{ errors.email }}
-            </FieldDescription>
+            <FieldError v-if="errors.email" :errors="[errors.email]" />
           </Field>
           <Field>
             <FieldLabel for="password">Password</FieldLabel>
             <Input id="password" name="password" type="password" required />
-            <FieldDescription v-if="errors.password" class="text-destructive">
-              {{ errors.password }}
-            </FieldDescription>
+            <FieldError v-if="errors.password" :errors="[errors.password]" />
           </Field>
           <Field>
             <FieldLabel for="passwordConfirmation">Password Confirmation</FieldLabel>
             <Input id="passwordConfirmation" name="passwordConfirmation" type="password" required />
-            <FieldDescription v-if="errors.passwordConfirmation" class="text-destructive">
-              {{ errors.passwordConfirmation }}
-            </FieldDescription>
+            <FieldError
+              v-if="errors.passwordConfirmation"
+              :errors="[errors.passwordConfirmation]"
+            />
           </Field>
           <Field>
             <Button :disabled="processing">Sign Up</Button>

@@ -161,16 +161,12 @@ const formatDate = (date: string) =>
             <Field>
               <FieldLabel for="title">Title</FieldLabel>
               <Input id="title" name="title" type="text" />
-              <FieldDescription v-if="errors.title" class="text-destructive">
-                {{ errors.title }}
-              </FieldDescription>
+              <FieldError v-if="errors.title" :errors="[errors.title]" />
             </Field>
             <Field>
               <FieldLabel for="content">Content</FieldLabel>
               <Textarea id="content" name="content" class="min-h-24" />
-              <FieldDescription v-if="errors.content" class="text-destructive">
-                {{ errors.content }}
-              </FieldDescription>
+              <FieldError v-if="errors.content" :errors="[errors.content]" />
             </Field>
             <Field>
               <Button :disabled="processing">Save note</Button>

@@ -17,16 +17,12 @@ import { Form, Link } from '@adonisjs/inertia/vue'
           <Field>
             <FieldLabel for="email">Email</FieldLabel>
             <Input id="email" name="email" type="text" required />
-            <FieldDescription v-if="errors.email" class="text-destructive">
-              {{ errors.email }}
-            </FieldDescription>
+            <FieldError v-if="errors.email" :errors="[errors.email]" />
           </Field>
           <Field>
             <FieldLabel for="password">Password</FieldLabel>
             <Input id="password" name="password" type="password" required />
-            <FieldDescription v-if="errors.password" class="text-destructive">
-              {{ errors.password }}
-            </FieldDescription>
+            <FieldError v-if="errors.password" :errors="[errors.password]" />
           </Field>
           <Field orientation="horizontal">
             <Checkbox id="rememberMe" name="rememberMe" :default-value="true" />
