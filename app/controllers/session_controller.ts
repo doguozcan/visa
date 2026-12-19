@@ -19,8 +19,10 @@ export default class SessionController {
     return response.redirect().toIntendedRoute('home')
   }
 
-  async destroy({ auth, response, session }: HttpContext) {
+  async destroy({ auth, response, session, inertia }: HttpContext) {
     await auth.use('web').logout()
+
+    inertia.clearHistory()
 
     session.flash('success', "You've signed out successfully!")
 
