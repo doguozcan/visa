@@ -58,8 +58,16 @@ npm init adonisjs@latest -- -K="doguozcan/visa" project
 cd project
 ```
 
+## Execute seeders
+
+```bash
+node ace db:seed
+```
+
 ## Start the development server
 
 ```bash
 npm run dev
 ```
+
+Sign in with the test user `johndoe@example.com` and the password `password`, or sign up to create a brand new account.

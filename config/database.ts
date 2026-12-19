@@ -43,6 +43,10 @@ const dbConfig = defineConfig({
         enabled: true,
         rulesPaths: ['./database/schema_rules.js'],
       },
+
+      seeders: {
+        paths: ['./database/seeders/main'],
+      },
     },
 
     /**
